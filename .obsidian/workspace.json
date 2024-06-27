@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1.8 Create role.md",
+                "file": "1.6 Class snapshot replication guide and create link server.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "1.8 Create role.md",
+                "file": "1.6 Class snapshot replication guide and create link server.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "1.8 Create role.md",
+                "file": "1.6 Class snapshot replication guide and create link server.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1.8 Create role.md"
+                "file": "1.6 Class snapshot replication guide and create link server.md"
               }
             }
           }
@@ -148,16 +148,17 @@
   },
   "active": "0dddd5711f32c988",
   "lastOpenFiles": [
+    "1.4 Create publication.md",
+    "1.3.2 Distribution.md",
+    "1.3.1 Create snapshot folder.md",
+    "1.2 Start agent.md",
+    "1.1 Set up new server sql.md",
+    "1. Main concept replication.md",
+    "1.8 Create role.md",
     "1.7 Create link server.md",
     "1.6 Class snapshot replication guide and create link server.md",
     "media/1.5 Create subscription.md",
-    "1.4 Create publication.md",
     "setup environment/1.4 Create publication (outdate).md",
-    "1.3.2 Distribution.md",
-    "1.2 Start agent.md",
-    "1.3.1 Create snapshot folder.md",
-    "1.1 Set up new server sql.md",
-    "1. Main concept replication.md",
     "Transpancy.md",
     "Transaction replication.md",
     "Storage procedure replication.md",
@@ -173,7 +174,6 @@
     "Login sa error.md",
     "Fragment type.md",
     "Fragment optimization.md",
-    "Fragment creation  strategy.md",
     "media/word-image-24.png",
     "media/word-image-24 1.png",
     "media/Peek 2023-09-15 21-32.gif",
