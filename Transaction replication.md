@@ -1,6 +1,6 @@
 
 Service require for distrobute
-![Pasted image 20240130225511](Media/Pasted%20image%2020240130225511.png)
+![Pasted image 20240130225511](media/Pasted%20image%2020240130225511.png)
 
 
 Truy vấn SQL ghi vào các biến để kiểm tra lỗi và số dòng trả về trong biến hệ thống

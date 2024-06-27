@@ -6,4 +6,4 @@
 -  Click **OK**
 - Restart SQL Services
 Make sure check security > logins > sa   settings property like below
-![Pasted image 20240301204756](Media/Pasted%20image%2020240301204756.png)
+![Pasted image 20240301204756](media/Pasted%20image%2020240301204756.png)

@@ -5,7 +5,7 @@ https://www.youtube.com/watch?v=AJmJUIphkak
 
 
 
-![Pasted image 20240221221104](Media/Pasted%20image%2020240221221104.png)
+![Pasted image 20240221221104](media/Pasted%20image%2020240221221104.png)
 Với bài toán này sẽ chia thành 2 database 
-![Pasted image 20240221221139](Media/Pasted%20image%2020240221221139.png)
+![Pasted image 20240221221139](media/Pasted%20image%2020240221221139.png)
 
