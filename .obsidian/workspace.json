@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Ý tưởng viết một số SP trong đề tài ngân hàng.md",
+                "file": "Transpancy.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Ý tưởng viết một số SP trong đề tài ngân hàng.md",
+                "file": "Transpancy.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Ý tưởng viết một số SP trong đề tài ngân hàng.md",
+                "file": "Transpancy.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Ý tưởng viết một số SP trong đề tài ngân hàng.md"
+                "file": "Transpancy.md"
               }
             }
           }
@@ -146,44 +146,45 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "700478e3d0f91eb1",
+  "active": "dddfb774cfc73659",
   "lastOpenFiles": [
-    "With statement CTE.md",
-    "Visual studio shortcut.md",
-    "Việc thay đổi làm mất nhất quán dữ liệu.md",
-    "Type of form.md",
-    "Thống kê tài khoản.md",
-    "Thống kê giao dịch.md",
-    "Temporary table.md",
-    "Sub form.md",
-    "Sử dụng bảng tạm.md",
-    "SQL injection.md",
-    "SQL convention.md",
-    "SQL Agent Job.md",
-    "Soft delete.md",
-    "Simple form.md",
-    "Setup dataset.md",
-    "Service.md",
-    "Ribbon design.md",
-    "Report.md",
-    "Replication monitor.md",
-    "Replication concept.md",
-    "Reference parameter pass in C-sharp.md",
-    "Project design.md",
-    "Phân mảnh dọc - server tra cứu.md",
-    "Parallel query.md",
-    "Optimal query.md",
-    "Mapping key relation.md",
-    "media/Pasted image 20240627150909.png",
-    "media/Pasted image 20240626082707.png",
-    "media/Pasted image 20240624220103.png",
-    "media/Pasted image 20240624220012.png",
-    "media/Pasted image 20240624215903.png",
-    "media/Pasted image 20240526190319.png",
-    "media/Pasted image 20240526182710.png",
-    "media/Pasted image 20240526182640.png",
-    "media/Pasted image 20240523193456.png",
-    "media/Pasted image 20240523193048.png",
+    "Transaction replication.md",
+    "Storage procedure replication.md",
+    "SQL Agent.md",
+    "Sample optimal query.md",
+    "Role and authorization.md",
+    "Replication type.md",
+    "Replication Resource.md",
+    "Remove replication.md",
+    "Optimal dadatabase.md",
+    "SQL server replication/Phân tán ngân hàng.md",
+    "Name link server.md",
+    "Login sa error.md",
+    "Fragment type.md",
+    "Fragment optimization.md",
+    "Fragment creation  strategy.md",
+    "Form field.md",
+    "Disable and delete old publication.md",
+    "Design system.md",
+    "Derived horizontal fragment.md",
+    "Delete server.md",
+    "Checkout status agent.md",
+    "1. environment/1. Main concept replication.md",
+    "1. environment/1.1 Set up new server sql.md",
+    "1. environment/1.4 Create publication.md",
+    "1. environment/1.4 Create publication (outdate).md",
+    "1. environment/1.8 Create role.md",
+    "media/word-image-24.png",
+    "media/word-image-24 1.png",
+    "media/Peek 2023-09-15 21-32.gif",
+    "media/Peek 2023-04-29 09-38.gif",
+    "media/Peek 2023-04-29 09-35.gif",
+    "media/Peek 2023-04-03 15-58.gif",
+    "media/Peek 2023-04-03 09-53.gif",
+    "media/Peek 2023-04-03 09-46.gif",
+    "media/Peek 2023-04-03 09-43.gif",
+    "media/Peek 2023-04-03 09-26.gif",
+    "1. environment",
     "media",
     "New folder"
   ]
