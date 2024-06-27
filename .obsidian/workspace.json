@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "abab99ccaf5e3eac",
+        "id": "3c98ea793196fe2f",
         "type": "tabs",
         "children": [
           {
-            "id": "700478e3d0f91eb1",
+            "id": "0dddd5711f32c988",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Transpancy.md",
+                "file": "1.8 Create role.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Transpancy.md",
+                "file": "1.8 Create role.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Transpancy.md",
+                "file": "1.8 Create role.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Transpancy.md"
+                "file": "1.8 Create role.md"
               }
             }
           }
@@ -146,8 +146,19 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "dddfb774cfc73659",
+  "active": "0dddd5711f32c988",
   "lastOpenFiles": [
+    "1.7 Create link server.md",
+    "1.6 Class snapshot replication guide and create link server.md",
+    "media/1.5 Create subscription.md",
+    "1.4 Create publication.md",
+    "setup environment/1.4 Create publication (outdate).md",
+    "1.3.2 Distribution.md",
+    "1.2 Start agent.md",
+    "1.3.1 Create snapshot folder.md",
+    "1.1 Set up new server sql.md",
+    "1. Main concept replication.md",
+    "Transpancy.md",
     "Transaction replication.md",
     "Storage procedure replication.md",
     "SQL Agent.md",
@@ -163,17 +174,6 @@
     "Fragment type.md",
     "Fragment optimization.md",
     "Fragment creation  strategy.md",
-    "Form field.md",
-    "Disable and delete old publication.md",
-    "Design system.md",
-    "Derived horizontal fragment.md",
-    "Delete server.md",
-    "Checkout status agent.md",
-    "1. environment/1. Main concept replication.md",
-    "1. environment/1.1 Set up new server sql.md",
-    "1. environment/1.4 Create publication.md",
-    "1. environment/1.4 Create publication (outdate).md",
-    "1. environment/1.8 Create role.md",
     "media/word-image-24.png",
     "media/word-image-24 1.png",
     "media/Peek 2023-09-15 21-32.gif",

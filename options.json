@@ -2,7 +2,7 @@
   "menu": {
     "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
     "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
-    "category-1": "[Bank Replication](https://www.github.com/trung-kieen/bank-replication/)\n\n{{{subitems}}}\n"
+    "category-1": "  ([Bank Replication](https://www.github.com/trung-kieen/bank-replication/)\n\n{{{subitems}}}\n)"
   },
   "rules": {
     "exclude": [
@@ -13,7 +13,7 @@
     ]
   },
   "separator": "#",
-  "linkTemplate": "./%s",
+  "linkTemplate": "(./%s)",
   "menuFile": "_Sidebar.md",
   "multilang": false,
   "menuOnly": true
