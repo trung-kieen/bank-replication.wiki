@@ -1,6 +1,6 @@
 [Beginners guide to accessing SQL Server through C# - CodeProject](https://www.codeproject.com/Articles/4416/Beginners-guide-to-accessing-SQL-Server-through-C)
 
-Duplicate with [[Query process]]
+Duplicate with [Query process](Query%20process)
 ```C#
 try
 {

@@ -1,7 +1,7 @@
 
 
 Bắt lỗi trong sql với `ex.State` 
-![[Pasted image 20240325045232.png]]
+![Pasted image 20240325045232](media/Pasted%20image%2020240325045232.png)
 
 Thường lỗi trong sql có dạng 
 ```

@@ -3,7 +3,7 @@
 SET XACT_ABORT ON
 ```
 [Image source](https://medium.com/nerd-for-tech/transactions-in-distributed-systems-b5ceea869d7d)
-![[Pasted image 20240409005731.png]]
+![Pasted image 20240409005731](media/Pasted%20image%2020240409005731.png)
 
 
 
@@ -89,12 +89,12 @@ DELETE RemoteServer.AdventureWorks2022.HumanResources.JobCandidate
 COMMIT TRANSACTION;
 GO
 ```
-- [[Transact-SQL)](https://learn.microsoft.com/en-us/sql/t-sql/language-elements/begin-transaction-transact-sql?view=sql-server-ver16|BEGIN TRANSACTION (Transact-SQL)]]
-- [[Transact-SQL)](https://learn.microsoft.com/en-us/sql/t-sql/language-elements/commit-transaction-transact-sql?view=sql-server-ver16|COMMIT TRANSACTION (Transact-SQL)]]
-- [[Transact-SQL)](https://learn.microsoft.com/en-us/sql/t-sql/language-elements/commit-work-transact-sql?view=sql-server-ver16|COMMIT WORK (Transact-SQL)]]
-- [[Transact-SQL)](https://learn.microsoft.com/en-us/sql/t-sql/language-elements/rollback-transaction-transact-sql?view=sql-server-ver16|ROLLBACK TRANSACTION (Transact-SQL)]]
-- [[Transact-SQL)](https://learn.microsoft.com/en-us/sql/t-sql/language-elements/rollback-work-transact-sql?view=sql-server-ver16|ROLLBACK WORK (Transact-SQL)]]
-- [[Transact-SQL)](https://learn.microsoft.com/en-us/sql/t-sql/language-elements/save-transaction-transact-sql?view=sql-server-ver16|SAVE TRANSACTION (Transact-SQL)]]
+- [BEGIN TRANSACTION (Transact-SQL)](Transact-SQL))
+- [COMMIT TRANSACTION (Transact-SQL)](Transact-SQL))
+- [COMMIT WORK (Transact-SQL)](Transact-SQL))
+- [ROLLBACK TRANSACTION (Transact-SQL)](Transact-SQL))
+- [ROLLBACK WORK (Transact-SQL)](Transact-SQL))
+- [SAVE TRANSACTION (Transact-SQL)](Transact-SQL))
 
 
 Within the Microsoft platform, all distributed transactions are controlled by the Microsoft Distributed Transaction Coordinator (MSDTC). The Distributed Transaction Coordinator talks to the application using transactions such as SQL Server, custom .NET applications and so on.
@@ -102,6 +102,6 @@ Within the Microsoft platform, all distributed transactions are controlled by th
 
 For this question lets assume there are two servers, **ServerA** and **ServerB**, and there is a linked server setup on **ServerA** to **ServerB**. Let's also assume I have [`REMOTE_PROC_TRANSACTIONS`](https://learn.microsoft.com/en-us/sql/t-sql/statements/set-remote-proc-transactions-transact-sql?view=sql-server-ver15) set to `ON` for both servers.
 
-![[Pasted image 20240409011015.png]]
+![Pasted image 20240409011015](media/Pasted%20image%2020240409011015.png)
 
 For this question lets assume there are two servers, **ServerA** and **ServerB**, and there is a linked server setup on **ServerA** to **ServerB**. Let's also assume I have [`REMOTE_PROC_TRANSACTIONS`](https://learn.microsoft.com/en-us/sql/t-sql/statements/set-remote-proc-transactions-transact-sql?view=sql-server-ver15) set to `ON` for both servers.

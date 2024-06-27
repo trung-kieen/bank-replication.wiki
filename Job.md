@@ -28,12 +28,12 @@ EXEC msdb.dbo.sp_add_jobserver
 ```
 
 
-![[Pasted image 20240419204939.png]]
+![Pasted image 20240419204939](media/Pasted%20image%2020240419204939.png)
 
 
 Ở đây để giảm chi phí thời gian tạo job ta chỉ tạo 1 job còn 1 lệnh SP sẽ chạy trực tiếp. Vì job chạy bất đồng bộ nên việc chạy sp trên job không cản trở lệnh tiếp theo chạy SP đó nhưng mà nhớ là các lệnh tiếp theo vẫn chạy theo cơ chế tuần tự.
 Một điểm khó chịu là SP chạy sau job sẽ không có thể hiện số liệu về cho SP điều kiển cơ chế song song này. 
-![[Pasted image 20240422044743.png]]
+![Pasted image 20240422044743](media/Pasted%20image%2020240422044743.png)
 
 Vậy nếu 2 thread lệnh này đều mong muốn trả về kết quả là một bảng dữ liệu vậy làm sao để tổng hợp chúng lại? 
 Với trường hợp lý tưởng câu lệnh song song thực hiện xong trước và trả về dữ liệu thì khi câu lệnh còn lại theo cơ chế tuần tự thực hiện xong thì dữ liệu tổng hợp là đầy đủ. Tuy nhiên nếu câu lệnh theo tuần tự thực hiện xong trước thì nó sẽ vướng mắc khi trả về dữ liệu vì câu lệnh chạy song song chưa thực hiện xong, mà theo cơ chế tuần tự việc tổng hợp dữ liệu thực hiện sau khi câu lệnh SP theo cơ chế tuần tự thực hiện xong. Vậy đâu là giải pháp vì ta không biết thời gian chờ mỗi máy chủ vì là thời gian ở runtime?
@@ -187,4 +187,4 @@ Với việc thực hiện tạo job từ login của người dùng sẽ gặp 
 > Job step là một câu lệnh để thực hiện một công việc nhất định. Mỗi job có thể có nhiều job step. Với bài toán hiện tại chỉ cần 1 job là đủ.
 
 Vậy cần cấp quyền sysadmin để thực hiện truy vấn song song. Nhưng nếu mà cấp quyền này cho từng login của người dùng sẽ tốn công. Nên ta có thể cấp quyền này cho tài khoản hỗ trợ kết nối (HTKN) 
-![[Pasted image 20240520150651.png]]
+![Pasted image 20240520150651](media/Pasted%20image%2020240520150651.png)

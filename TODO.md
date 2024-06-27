@@ -26,4 +26,4 @@ Merge cell  on branch
 Nhan vien lap phieu report 
 Thêm tên chi nhánh và nhân viên lập phiếu 
 
-![[Pasted image 20240626082707.png]]
+![Pasted image 20240626082707](media/Pasted%20image%2020240626082707.png)

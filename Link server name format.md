@@ -7,7 +7,7 @@
 ```
 
 
-![[Pasted image 20240409062700.png]]
+![Pasted image 20240409062700](media/Pasted%20image%2020240409062700.png)
 The next option “Rpc” is  
 used to allow remote procedures calls “from” the linked server
 

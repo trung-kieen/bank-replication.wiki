@@ -1,8 +1,8 @@
 [Executing Dynamic SQL Using sp_executesql | Database Journal](https://www.databasejournal.com/ms-sql/executing-dynamic-sql-using-sp-executesql/)
-[[Transact-SQL) - SQL Server | Microsoft Learn](https://learn.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-executesql-transact-sql?view=sql-server-ver16|sp_executesql (Transact-SQL) - SQL Server | Microsoft Learn]]
+[ Microsoft Learn](https://learn.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-executesql-transact-sql?view=sql-server-ver16|sp_executesql (Transact-SQL) - SQL Server | Microsoft Learn](Transact-SQL)%20-%20SQL%20Server%20)
 
 [How to arrange repeating code in a SQL Server stored procedure? - Stack Overflow](https://stackoverflow.com/questions/65349868/how-to-arrange-repeating-code-in-a-sql-server-stored-procedure)
-[[youtube.com)](https://www.youtube.com/watch?v=j8tzGPYw7bM&ab_channel=LearnatKnowstar|SQL | Create and Execute Dynamic SQL Query | SQL Injection (youtube.com)]]
+[SQL | Create and Execute Dynamic SQL Query | SQL Injection (youtube.com)](youtube.com))
 
 ```sql
     DECLARE @Phase INT = 0
@@ -34,22 +34,22 @@
 ...
 ```
 
-![[Pasted image 20240406053108.png]]
+![Pasted image 20240406053108](media/Pasted%20image%2020240406053108.png)
 
 Other wise we can use  QUOTENAME for wrapper string 
-![[Pasted image 20240406061315.png]]
+![Pasted image 20240406061315](media/Pasted%20image%2020240406061315.png)
 
-![[Pasted image 20240406061720.png]]
+![Pasted image 20240406061720](media/Pasted%20image%2020240406061720.png)
 
 To run 
-![[Pasted image 20240406053125.png]]
+![Pasted image 20240406053125](media/Pasted%20image%2020240406053125.png)
 
 
 We can use SP for this job, this expect  parameter is unicode 
 
 For more [read this blog for detail](https://know-star.blogspot.com/2022/12/dynamic-sql-how-to-code-execute-and.html) 
 # Use if case 
-![[Pasted image 20240406052826.png]]
+![Pasted image 20240406052826](media/Pasted%20image%2020240406052826.png)
 
 
 ```sql
@@ -59,7 +59,7 @@ EXEC(@sql) AT linkedServer
 
 ## EXECUTE AT
 
-[[Transact-SQL)](https://learn.microsoft.com/en-us/sql/t-sql/language-elements/execute-transact-sql?view=sql-server-ver16|EXECUTE (Transact-SQL)]]
+[EXECUTE (Transact-SQL)](Transact-SQL))
 
 Allows dynamic SQL to run against a linked server. One of the parameters of the `EXECUTE` call is `AT`, which is designed to bypass the `OPENQUERY` and `OPENROWSET` restrictions. `EXECUTE (``<query>``) AT [<linked server>]` is dynamic SQL that can return any number of result sets from a remote server.
 
@@ -85,7 +85,7 @@ WHERE CustomerID = ? AND LastName = ?', @CustomerID, @LastName) AT [linkedserver
 
 
 # Otherwise we can use OPENQUERY 
-[[Transact-SQL) - SQL Server | Microsoft Learn](https://learn.microsoft.com/en-us/sql/t-sql/functions/openquery-transact-sql?view=sql-server-ver16&redirectedfrom=MSDN|OPENQUERY (Transact-SQL) - SQL Server | Microsoft Learn]]
+[ Microsoft Learn](https://learn.microsoft.com/en-us/sql/t-sql/functions/openquery-transact-sql?view=sql-server-ver16&redirectedfrom=MSDN|OPENQUERY (Transact-SQL) - SQL Server | Microsoft Learn](Transact-SQL)%20-%20SQL%20Server%20)
 ```
 OPENQUERY ( linked_server ,'query' )  
 ```

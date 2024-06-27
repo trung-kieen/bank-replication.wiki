@@ -38,7 +38,7 @@ Giải pháp:
 Khi bài toán phân tán dữ trên nhiều hơn 1 vị từ: như phòng ban => chia phân mảnh theo phòng ban 
 
 Chẳng hạn ta có dữ liệu theo 2 vị từ mã phòng ban và nghiệp vụ 
-![[Pasted image 20240406042633.png]]
+![Pasted image 20240406042633](media/Pasted%20image%2020240406042633.png)
 
 
 

@@ -38,7 +38,7 @@ SELECT 'SP2' AS Source, ID, Name, Value FROM #TempResults;
 
 **UNION (Remove Duplicates)**
 **UNION ALL (Include All Rows)**
-![[Pasted image 20240414005437.png]]
+![Pasted image 20240414005437](media/Pasted%20image%2020240414005437.png)
 
 # Credit 
 [sql server - Run stored procedures in parallel - Database Administrators Stack Exchange](https://dba.stackexchange.com/questions/173265/run-stored-procedures-in-parallel)

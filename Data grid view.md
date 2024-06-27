@@ -1,7 +1,7 @@
 # Common concept 
 [Docs](https://docs.devexpress.com/WindowsForms/2385/common-features/data-binding/traditional-data-binding-methods)
 
-![[Pasted image 20240327002601.png]]
+![Pasted image 20240327002601](media/Pasted%20image%2020240327002601.png)
 Data-aware controls usually provide the **DataSource** and **DataMember** properties that let you bind them to a data source. In most cases, a control can be bound to a data source using the **DataSource** property alone (the **DataMember** property is left set to an empty string).
 
 A data source (e.g., a DataSet object) may contain several lists, tables or data relationships. To bind the control in this case, set the control’s **DataSource** property to the aggregated data source and set its **DataMember** property to the name that identifies the desired table/list/data relationship
@@ -53,9 +53,9 @@ ____
 				
 
 
-[[https://www.youtube.com/watch?v=Uoz4NS15lj8&ab_channel=ProgrammingforEverybody|Programming C#: insert, update and delete data in datagridview without using database (youtube.com]]]]
+[](https://www.youtube.com/watch?v=Uoz4NS15lj8&ab_channel=ProgrammingforEverybody|Programming%20C#:%20insert,%20update%20and%20delete%20data%20in%20datagridview%20without%20using%20database%20(youtube.com)]]
 
-[[https://www.youtube.com/watch?v=Ma_sgNYkMDs&ab_channel=DJOamen|How to Add, Save, Print and Delete Data from DataGridView in C# (youtube.com]]]]
+[](https://www.youtube.com/watch?v=Ma_sgNYkMDs&ab_channel=DJOamen|How%20to%20Add,%20Save,%20Print%20and%20Delete%20Data%20from%20DataGridView%20in%20C#%20(youtube.com)]]
 
 
 Thêm và xóa dữ liệu trong dataset 
@@ -64,10 +64,10 @@ Thêm và xóa dữ liệu trong dataset
 
 
 
-![[Pasted image 20240327001652.png]]
+![Pasted image 20240327001652](media/Pasted%20image%2020240327001652.png)
 
 
-![[Pasted image 20240327001730.png]]
+![Pasted image 20240327001730](media/Pasted%20image%2020240327001730.png)
 
 Grid control để kết nối với dữ liệu
 gridControl1.DataSource = null; 
@@ -126,16 +126,16 @@ DataRowView drv = (DataRowView)myBindingSource.AddNew();
 ```
 
 Row from event handle 
-![[Pasted image 20240331185246.png]]
+![Pasted image 20240331185246](media/Pasted%20image%2020240331185246.png)
 
 
 # Self fill data set  with query
 
-![[Pasted image 20240331200724.png]]
+![Pasted image 20240331200724](media/Pasted%20image%2020240331200724.png)
 
-![[Pasted image 20240331200749.png]]
+![Pasted image 20240331200749](media/Pasted%20image%2020240331200749.png)
 # Advance 
-[[youtube.com)](https://www.youtube.com/watch?v=AdHF6FIYUUc&ab_channel=HoàngHiếu|[Devexpress]]
+[[Devexpress](youtube.com))
 # CURD method 
 `gv.AddNewRow()`
 `gv.OptionsNavigation.AutoFocusNewRow = true`
