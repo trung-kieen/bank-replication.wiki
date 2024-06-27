@@ -1,0 +1,3 @@
+Ví dụ nhân viên có liên quan tới các phiếu nhập và phiếu xuất => Khi xóa làm mất đi dữ liệu của khách hàng => Ta không xóa mà chỉ dùng một cột đánh dấu là nhân viên này đã bị xóa để không hiển thị và sử dụng 
+
+Một câu hỏi được sử dụng ra thi sau khi thi thì bị phản hồi là sai việc sửa dữ liệu câu hỏi này làm thiếu nhất quán dữ liệu làm sai lệnh đề thi của các năm trước đã sử dụng => ta đánh dấu bằng cột không sử dụng để tránh câu hỏi này được sử dụng cho các năm tiếp theo mà vẫn giữ cho việc sử dụng để xem lại đề thi của các năm cũ. Câu hỏi sai sót có thể sửa lại và thêm với tư cách một câu hỏi mới.

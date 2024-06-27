@@ -1,0 +1,1 @@
+- Tránh trùng CMND giữa các chi nhánh vì khách hàng chỉ có thể đăng ký ở một chi nhánh 

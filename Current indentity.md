@@ -1,0 +1,1 @@
+[[mssqltips.com)](https://www.mssqltips.com/sqlservertip/5554/sql-server-current-identity-value-report-for-all-tables/|SQL Server Current Identity Value Report for All Tables (mssqltips.com)]]

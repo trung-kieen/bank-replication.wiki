@@ -1,0 +1,4 @@
+- Soft delete 
+- Distribute transaction
+- Parallel query with sql agent job
+- Implement undo, redo feature via command pattern 
