@@ -53,9 +53,9 @@ ____
 				
 
 
-[](https://www.youtube.com/watch?v=Uoz4NS15lj8&ab_channel=ProgrammingforEverybody|Programming%20C#:%20insert,%20update%20and%20delete%20data%20in%20datagridview%20without%20using%20database%20(youtube.com)]]
+[Insert, update and delete data in datagridview without using database](https://www.youtube.com/watch?v=Uoz4NS15lj8&ab_channel=ProgrammingforEverybody|Programming%20C#:%20insert,%20update%20and%20delete%20data%20in%20datagridview%20without%20using%20database%20(youtube.com)]]
 
-[](https://www.youtube.com/watch?v=Ma_sgNYkMDs&ab_channel=DJOamen|How%20to%20Add,%20Save,%20Print%20and%20Delete%20Data%20from%20DataGridView%20in%20C#%20(youtube.com)]]
+[How to Add, Save, Print and Delete Data from DataGridView in C#](https://www.youtube.com/watch?v=Ma_sgNYkMDs&ab_channel=DJOamen|How%20to%20Add,%20Save,%20Print%20and%20Delete%20Data%20from%20DataGridView%20in%20C#%20(youtube.com)]]
 
 
 Thêm và xóa dữ liệu trong dataset 
@@ -70,10 +70,9 @@ Thêm và xóa dữ liệu trong dataset
 ![Pasted image 20240327001730](media/Pasted%20image%2020240327001730.png)
 
 Grid control để kết nối với dữ liệu
-gridControl1.DataSource = null; 
 
 Grid view để kết nối với giao diện
-gridView1.Columns.Clear();
+
 
 
 # Một số code ví dụ 

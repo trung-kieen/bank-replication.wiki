@@ -1,3 +1,4 @@
 Giải pháp 1: thêm cột số dư sau để trong bảng dữ liệu để tính toán dễ dàng hơn
 Giải pháp 2: sử dụng bảng tạm dùng cursor để tính dữ liệu theo tính cột từ ngày gần nhất quay lui 
-=>Vấn đề khi tạo dataset hoặc binding SP vào trong report sẽ lỗi vì bảng tạm chỉ xuất hiện tạm thời và không có cấu trúc nên chương trình không xác định được để tạo thành bảng mapping cho report. => Phải tự mapping nhưng mà mình có cách hơi tricky là tạo SP_ lấy dữ liệu đầu vào và trả về các cột tương ứng từ bảng thật (các cột không có giá trị thì để mặt định 0) rồi vào code Initialize để đổi tên SP => hoạt động :))
+=>Vấn đề khi tạo dataset hoặc binding SP vào trong report sẽ lỗi vì bảng tạm chỉ xuất hiện tạm thời và không có cấu trúc nên chương trình không xác định được để tạo thành bảng mapping cho report. => Phải tự mapping nhưng mà mình có cách hơi tricky là tạo SP_ lấy dữ liệu đầu vào và trả về các cột tương ứng từ bảng thật (các cột không có giá trị thì để mặt định 0) rồi vào code Initialize để đổi tên SP => hoạt động :>
+Giải pháp khác ??? 

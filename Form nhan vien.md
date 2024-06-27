@@ -53,13 +53,13 @@ Nhưng mà ta muốn nó hiện thị rõ ràng hơn => Chọn grid => Phải ch
 ![Pasted image 20240325063942](media/Pasted%20image%2020240325063942.png)
 
 ![Pasted image 20240325064100](media/Pasted%20image%2020240325064100.png)
-? Điểm khác biệt giữa lấy data set trong cơ sở dữ liệu phân tán và cơ sở dữ liệu tập trung
-Xóa rowguid id vì not null và ta không thể sửa hay thêm nó mà hệ thống phân tán mới có quyền (nút xóa là cái thứ 3 chứ không phải cái dữa)
+Điểm khác biệt giữa lấy data set trong cơ sở dữ liệu phân tán và cơ sở dữ liệu tập trung?
+Xóa rowguid id vì not null và ta không thể sửa hay thêm nó mà hệ thống phân tán mới có quyền (nút xóa là cái thứ 3 chứ không phải cái giữa)
 ![Pasted image 20240325064509](media/Pasted%20image%2020240325064509.png)
 
 
 
-Tạo phần form để thêm xóa  sửa ? 
+Tạo phần form để thêm xóa sửa ? 
 => Tạo panel control bao phủ  
 Tạo thuộc tính fill cho panel để phủ phần còn lại 
 ![Pasted image 20240325074925](media/Pasted%20image%2020240325074925.png)
@@ -106,7 +106,7 @@ Ví dụ kéo MasoDDH vào trong form => tạo binding source và table adapter 
 
 
 Cái binding source được tạo ra là FK của nhan vien 
-(đổi tên binding source thành bds nha)
+(đổi tên binding source thành bds)
 ![Pasted image 20240325082347](media/Pasted%20image%2020240325082347.png)
 
 Tương tự với 2 data table còn lại  nếu có foreign key

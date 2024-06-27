@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "44ce4277db027343",
+        "id": "abab99ccaf5e3eac",
         "type": "tabs",
         "children": [
           {
-            "id": "8703ea76c6416496",
+            "id": "700478e3d0f91eb1",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Report.md",
+                "file": "Ý tưởng viết một số SP trong đề tài ngân hàng.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Report.md",
+                "file": "Ý tưởng viết một số SP trong đề tài ngân hàng.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Report.md",
+                "file": "Ý tưởng viết một số SP trong đề tài ngân hàng.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Report.md"
+                "file": "Ý tưởng viết một số SP trong đề tài ngân hàng.md"
               }
             }
           }
@@ -146,34 +146,35 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "8703ea76c6416496",
+  "active": "700478e3d0f91eb1",
   "lastOpenFiles": [
-    "TODO.md",
+    "With statement CTE.md",
+    "Visual studio shortcut.md",
     "Việc thay đổi làm mất nhất quán dữ liệu.md",
-    "Temporary table.md",
-    "Report.md",
-    "Giới thiệu.md",
+    "Type of form.md",
     "Thống kê tài khoản.md",
     "Thống kê giao dịch.md",
-    "SQL Csharp.md",
+    "Temporary table.md",
+    "Sub form.md",
+    "Sử dụng bảng tạm.md",
+    "SQL injection.md",
     "SQL convention.md",
+    "SQL Agent Job.md",
     "Soft delete.md",
     "Simple form.md",
+    "Setup dataset.md",
     "Service.md",
     "Ribbon design.md",
+    "Report.md",
     "Replication monitor.md",
     "Replication concept.md",
-    "Reference parameter pass.md",
+    "Reference parameter pass in C-sharp.md",
     "Project design.md",
     "Phân mảnh dọc - server tra cứu.md",
     "Parallel query.md",
     "Optimal query.md",
-    "Outline.md",
-    "Mở tài khoản.md",
-    "My report.md",
     "Mapping key relation.md",
-    "Mapping replication.md",
-    "Login form.md",
+    "media/Pasted image 20240627150909.png",
     "media/Pasted image 20240626082707.png",
     "media/Pasted image 20240624220103.png",
     "media/Pasted image 20240624220012.png",
@@ -183,7 +184,6 @@
     "media/Pasted image 20240526182640.png",
     "media/Pasted image 20240523193456.png",
     "media/Pasted image 20240523193048.png",
-    "media/Pasted image 20240523074847.png",
     "media",
     "New folder"
   ]

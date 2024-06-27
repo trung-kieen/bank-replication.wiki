@@ -1,7 +1,6 @@
-https://www.youtube.com/watch?v=OXnKnPHay6k&list=PL6XbmwursK7ZdV_GE--If5JT6BmFTfBnS&index=4
-Tạo data reader??
+
+https://youtu.be/RNyr1Dybt54?si=YyJWO4kb8zDIaxH0
 Gồm bảng chính và bảng phụ. Khi chọn hàng ngang ở bảng chính thì nó sẽ hiển thị thông tin của các vật tư liên quan tới đầu 1 thôi 
-https://www.youtube.com/watch?v=RNyr1Dybt54&list=PL6XbmwursK7ZdV_GE--If5JT6BmFTfBnS&index=8
 Ta làm việc với phiếu nhập rồi chọn thì hiển thị ra chi tiết phiếu nhập tương ứng 
 ![Pasted image 20240422054719](media/Pasted%20image%2020240422054719.png)
 

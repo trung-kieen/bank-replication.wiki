@@ -7,17 +7,16 @@ Create view to get all subscriber (exclusive the last subscriber to query data)
 This table have two column: name (meaning for user understand) and server name (persistence for use in connection)
 
 ![Pasted image 20240316205923](media/Pasted%20image%2020240316205923.png)
-[get_subscriber](https://youtu.be/5MLDYrsdd0o?si=4bFX2Vsbn5XE2Rxc&t=5528)
+[Get subscriber](https://youtu.be/5MLDYrsdd0o?si=4bFX2Vsbn5XE2Rxc&t=5528)
 SP lay thong tin nhan vien
 
 - input: loginname , password 
 - output: manv, hoten, nhom
 (loginname  => username with this login name is the same value with manv for further query => use loginame is tha manv)
-[2024 02 03 14 14 12 P2 Phân Quyền (youtube.com)](youtube.com))
 How to apply them? 
 Go to publication => agent and push to subscriber 
 
-Thay đổi tiêu đề của subscription 
+Thay đổi tiêu đề của publication
 ![Pasted image 20240320050345](media/Pasted%20image%2020240320050345.png)
 Chạy view này trên `NGANHANG`
 ![Pasted image 20240320050613](media/Pasted%20image%2020240320050613.png)
@@ -33,7 +32,6 @@ Change global variable follow change this subscribers
 ![Pasted image 20240320060842](media/Pasted%20image%2020240320060842.png)
 *Nút đăng nhập*
 - Kiểm tra kết nối thành công hay không
-- 
 ![Pasted image 20240320062442](media/Pasted%20image%2020240320062442.png)
 # Winform design 
 

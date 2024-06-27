@@ -1,1 +1,0 @@
-[SQL Server Current Identity Value Report for All Tables (mssqltips.com)](mssqltips.com))
