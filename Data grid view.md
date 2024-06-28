@@ -145,5 +145,6 @@ if(ds.HasChange()){
 	da.Update(ds.Table["Khoa"]);
 }
 ```
-``
+
+[kết nối SQL với form trong c# , datagirdview , thêm, xóa sửa dử liệu trong datagirdview (youtube.com)](https://www.youtube.com/watch?v=N4WgLERqul8&ab_channel=TechDevTV)
 [c# - Simple way to copy or clone a DataRow? - Stack Overflow](https://stackoverflow.com/questions/12025012/simple-way-to-copy-or-clone-a-datarow)

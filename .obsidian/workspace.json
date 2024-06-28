@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Create button with icon.md",
+                "file": "Distribute transaction.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Create button with icon.md",
+                "file": "Distribute transaction.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Create button with icon.md",
+                "file": "Distribute transaction.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Create button with icon.md"
+                "file": "Distribute transaction.md"
               }
             }
           }
@@ -148,10 +148,32 @@
   },
   "active": "0dddd5711f32c988",
   "lastOpenFiles": [
+    "Disable and delete old publication.md",
+    "Distribute transaction.md",
+    "Design system.md",
+    "Derived horizontal fragment.md",
+    "Delete server.md",
+    "Date.md",
+    "Dataset.md",
+    "Database NGANHANG.md",
+    "Data grid view.md",
+    "Data binding definition.md",
+    "Cusor.md",
+    "CURD sql server.md",
+    "Create login form.md",
+    "Create button with icon.md",
+    "Chuyển nhân viên.md",
+    "Checkout status agent.md",
+    "Catch error.md",
+    "Avoid repeative chunk code dynamic query.md",
+    "1.8 Create role.md",
+    "1.7 Create link server.md",
+    "1.2 Start agent.md",
     "1.1 Set up new server sql.md",
+    "1. Main concept replication.md",
+    "Highlight technology.md",
     "1.3.2 Distribution.md",
     "1.3.1 Create snapshot folder.md",
-    "1.6 Class snapshot replication guide and create link server.md",
     "media/word-image-24 1.png",
     "media/Peek 2023-09-15 21-32.gif",
     "media/Peek 2023-04-29 09-38.gif",
@@ -162,27 +184,6 @@
     "media/Peek 2023-04-03 09-43.gif",
     "media/Peek 2023-04-03 09-26.gif",
     "media/Peek 2023-02-16 18-43.gif",
-    "1. Main concept replication.md",
-    "1.8 Create role.md",
-    "1.7 Create link server.md",
-    "1.4 Create publication.md",
-    "1.2 Start agent.md",
-    "media/1.5 Create subscription.md",
-    "setup environment/1.4 Create publication (outdate).md",
-    "Transpancy.md",
-    "Transaction replication.md",
-    "Storage procedure replication.md",
-    "SQL Agent.md",
-    "Sample optimal query.md",
-    "Role and authorization.md",
-    "Replication type.md",
-    "Replication Resource.md",
-    "Remove replication.md",
-    "Optimal dadatabase.md",
-    "SQL server replication/Phân tán ngân hàng.md",
-    "Name link server.md",
-    "Login sa error.md",
-    "Fragment type.md",
     "1. environment",
     "media",
     "New folder"
